@@ -5,3 +5,10 @@ For each example:
 Create a new file with a "CodeReview" suffix (i.e. Example1CodeReview.cs). Copy the content from the original file and add inline comments providing suggestions and asking clarifying questions as if this was a code review you were performing for a fellow engineer. You may also correct the code with your own edits in addition to adding comments.
 
 We will meet with you to talk over these examples and your thoughts on them. There, you can explain what you changed and questions you might ask a developer who submitted this code, as well as explain what you think the given code actually does.
+
+
+----------------------- Added by Dhruv- code review-------------------
+
+--I have added several new files which I felt can be helpful breaking down code to more modular level
+-- For each example, I have created seperate folders, inside which all the files related to that example is saved
+--I have tried to comment on as much changes i could.
